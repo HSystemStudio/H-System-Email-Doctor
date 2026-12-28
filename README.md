@@ -121,7 +121,25 @@ A szoftver támogatja a technikai döntéshozatalt, de nem garantálja a beérke
 - Küldői reputáció helyreállításának támogatása
 - Folyamatos monitorozás és jelentéskészítés
 
----
+----
+
+## 🖥️ Software Screenshots | Szoftveres képernyőképek
+
+Actual application screenshots from a demonstration environment using synthetic data.
+
+Valódi szoftveres képernyőképek, mesterséges tesztadatokat használó demókörnyezetből.
+
+### 1. Dashboard | Vezérlőpult
+<img width="1920" height="1080" alt="01-dashboard" src="https://github.com/user-attachments/assets/f77d81e5-5dc2-4781-89af-13e1efc03b62" />
+
+### 2. Reputation Recovery | Reputáció-helyreállítás
+<img width="1920" height="1080" alt="04-recovery" src="https://github.com/user-attachments/assets/efc0ce41-c14e-4e41-be71-ed7cc57867cf" />
+
+### 3. Monitoring & Automation | Monitorozás és automatizáció
+<img width="1920" height="1080" alt="07-automation" src="https://github.com/user-attachments/assets/ab9a4b5e-4908-41ca-ae58-d96fffd90367" />
+
+### 4. Professional Reports | Professzionális jelentések
+<img width="1920" height="1080" alt="06-reports" src="https://github.com/user-attachments/assets/6fb290ee-b41b-44cb-b202-965691379570" />
 
 ## 🔒 Intellectual Property | Szellemi tulajdon
 
