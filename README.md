@@ -7,6 +7,26 @@
 
 ---
 
+## 🎬 Software Demonstration / Szoftverbemutató
+
+### 🇬🇧 English – Full Software Demonstration
+
+[![Watch the English demonstration on YouTube](https://img.youtube.com/vi/G6V3q7EKCqg/hqdefault.jpg)](https://youtu.be/G6V3q7EKCqg)
+
+[Watch on YouTube](https://youtu.be/G6V3q7EKCqg)
+
+### 🇭🇺 Magyar – Teljes szoftverbemutató
+
+[![Magyar szoftverbemutató megtekintése a YouTube-on](https://img.youtube.com/vi/X1qSoO1-Sso/hqdefault.jpg)](https://youtu.be/X1qSoO1-Sso)
+
+[Megtekintés a YouTube-on](https://youtu.be/X1qSoO1-Sso)
+
+**Official website / Hivatalos weboldal:** [h-system.eu](https://h-system.eu/)
+
+**Product page / Termékoldal:** [H System Email Doctor](https://h-system.eu/email-doctor/)
+
+---
+
 ## 🌐 Project Overview
 
 H System Email Doctor is an independently developed diagnostic and monitoring solution designed to support email infrastructure analysis, deliverability improvement, and structured sender reputation recovery.
